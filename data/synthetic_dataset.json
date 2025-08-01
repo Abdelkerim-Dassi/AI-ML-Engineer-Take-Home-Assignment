@@ -1,0 +1,702 @@
+[
+    {
+        "business_description": "organic coffee shop in downtown area",
+        "expected_domains": [
+            "organiccoffeeshopindowntownarea.com",
+            "organicin.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop specializing in ethical sourcing",
+        "expected_domains": [
+            "organiccoffeeshopspecializinginethicalsourcing.com",
+            "organicspecializing.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop with a focus on community engagement",
+        "expected_domains": [
+            "organiccoffeeshopwithafocusoncommunityengagement.com",
+            "organicwith.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop offering personalized customer service",
+        "expected_domains": [
+            "organiccoffeeshopofferingpersonalizedcustomerservice.com",
+            "organicoffering.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop using blockchain technology",
+        "expected_domains": [
+            "organiccoffeeshopusingblockchaintechnology.com",
+            "organicusing.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop for small businesses",
+        "expected_domains": [
+            "organiccoffeeshopforsmallbusinesses.com",
+            "organicfor.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop with a unique artistic flair",
+        "expected_domains": [
+            "organiccoffeeshopwithauniqueartisticflair.com",
+            "organicwith.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop providing educational workshops",
+        "expected_domains": [
+            "organiccoffeeshopprovidingeducationalworkshops.com",
+            "organicproviding.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop known for its innovative approach",
+        "expected_domains": [
+            "organiccoffeeshopknownforitsinnovativeapproach.com",
+            "organicknown.net"
+        ]
+    },
+    {
+        "business_description": "organic coffee shop serving gourmet pastries",
+        "expected_domains": [
+            "organiccoffeeshopservinggourmetpastries.com",
+            "organicserving.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup in downtown area",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupindowntownarea.com",
+            "AI-poweredin.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup specializing in ethical sourcing",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupspecializinginethicalsourcing.com",
+            "AI-poweredspecializing.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup with a focus on community engagement",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupwithafocusoncommunityengagement.com",
+            "AI-poweredwith.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup offering personalized customer service",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupofferingpersonalizedcustomerservice.com",
+            "AI-poweredoffering.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup using blockchain technology",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupusingblockchaintechnology.com",
+            "AI-poweredusing.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup for small businesses",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupforsmallbusinesses.com",
+            "AI-poweredfor.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup with a unique artistic flair",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupwithauniqueartisticflair.com",
+            "AI-poweredwith.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup providing educational workshops",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupprovidingeducationalworkshops.com",
+            "AI-poweredproviding.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup known for its innovative approach",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupknownforitsinnovativeapproach.com",
+            "AI-poweredknown.net"
+        ]
+    },
+    {
+        "business_description": "AI-powered legal tech startup serving gourmet pastries",
+        "expected_domains": [
+            "AI-poweredlegaltechstartupservinggourmetpastries.com",
+            "AI-poweredserving.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand in downtown area",
+        "expected_domains": [
+            "sustainablefashionbrandindowntownarea.com",
+            "sustainablein.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand specializing in ethical sourcing",
+        "expected_domains": [
+            "sustainablefashionbrandspecializinginethicalsourcing.com",
+            "sustainablespecializing.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand with a focus on community engagement",
+        "expected_domains": [
+            "sustainablefashionbrandwithafocusoncommunityengagement.com",
+            "sustainablewith.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand offering personalized customer service",
+        "expected_domains": [
+            "sustainablefashionbrandofferingpersonalizedcustomerservice.com",
+            "sustainableoffering.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand using blockchain technology",
+        "expected_domains": [
+            "sustainablefashionbrandusingblockchaintechnology.com",
+            "sustainableusing.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand for small businesses",
+        "expected_domains": [
+            "sustainablefashionbrandforsmallbusinesses.com",
+            "sustainablefor.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand with a unique artistic flair",
+        "expected_domains": [
+            "sustainablefashionbrandwithauniqueartisticflair.com",
+            "sustainablewith.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand providing educational workshops",
+        "expected_domains": [
+            "sustainablefashionbrandprovidingeducationalworkshops.com",
+            "sustainableproviding.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand known for its innovative approach",
+        "expected_domains": [
+            "sustainablefashionbrandknownforitsinnovativeapproach.com",
+            "sustainableknown.net"
+        ]
+    },
+    {
+        "business_description": "sustainable fashion brand serving gourmet pastries",
+        "expected_domains": [
+            "sustainablefashionbrandservinggourmetpastries.com",
+            "sustainableserving.net"
+        ]
+    },
+    {
+        "business_description": "local bakery in downtown area",
+        "expected_domains": [
+            "localbakeryindowntownarea.com",
+            "localin.net"
+        ]
+    },
+    {
+        "business_description": "local bakery specializing in ethical sourcing",
+        "expected_domains": [
+            "localbakeryspecializinginethicalsourcing.com",
+            "localspecializing.net"
+        ]
+    },
+    {
+        "business_description": "local bakery with a focus on community engagement",
+        "expected_domains": [
+            "localbakerywithafocusoncommunityengagement.com",
+            "localwith.net"
+        ]
+    },
+    {
+        "business_description": "local bakery offering personalized customer service",
+        "expected_domains": [
+            "localbakeryofferingpersonalizedcustomerservice.com",
+            "localoffering.net"
+        ]
+    },
+    {
+        "business_description": "local bakery using blockchain technology",
+        "expected_domains": [
+            "localbakeryusingblockchaintechnology.com",
+            "localusing.net"
+        ]
+    },
+    {
+        "business_description": "local bakery for small businesses",
+        "expected_domains": [
+            "localbakeryforsmallbusinesses.com",
+            "localfor.net"
+        ]
+    },
+    {
+        "business_description": "local bakery with a unique artistic flair",
+        "expected_domains": [
+            "localbakerywithauniqueartisticflair.com",
+            "localwith.net"
+        ]
+    },
+    {
+        "business_description": "local bakery providing educational workshops",
+        "expected_domains": [
+            "localbakeryprovidingeducationalworkshops.com",
+            "localproviding.net"
+        ]
+    },
+    {
+        "business_description": "local bakery known for its innovative approach",
+        "expected_domains": [
+            "localbakeryknownforitsinnovativeapproach.com",
+            "localknown.net"
+        ]
+    },
+    {
+        "business_description": "local bakery serving gourmet pastries",
+        "expected_domains": [
+            "localbakeryservinggourmetpastries.com",
+            "localserving.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store in downtown area",
+        "expected_domains": [
+            "onlinepetsupplystoreindowntownarea.com",
+            "onlinein.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store specializing in ethical sourcing",
+        "expected_domains": [
+            "onlinepetsupplystorespecializinginethicalsourcing.com",
+            "onlinespecializing.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store with a focus on community engagement",
+        "expected_domains": [
+            "onlinepetsupplystorewithafocusoncommunityengagement.com",
+            "onlinewith.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store offering personalized customer service",
+        "expected_domains": [
+            "onlinepetsupplystoreofferingpersonalizedcustomerservice.com",
+            "onlineoffering.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store using blockchain technology",
+        "expected_domains": [
+            "onlinepetsupplystoreusingblockchaintechnology.com",
+            "onlineusing.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store for small businesses",
+        "expected_domains": [
+            "onlinepetsupplystoreforsmallbusinesses.com",
+            "onlinefor.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store with a unique artistic flair",
+        "expected_domains": [
+            "onlinepetsupplystorewithauniqueartisticflair.com",
+            "onlinewith.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store providing educational workshops",
+        "expected_domains": [
+            "onlinepetsupplystoreprovidingeducationalworkshops.com",
+            "onlineproviding.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store known for its innovative approach",
+        "expected_domains": [
+            "onlinepetsupplystoreknownforitsinnovativeapproach.com",
+            "onlineknown.net"
+        ]
+    },
+    {
+        "business_description": "online pet supply store serving gourmet pastries",
+        "expected_domains": [
+            "onlinepetsupplystoreservinggourmetpastries.com",
+            "onlineserving.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service in downtown area",
+        "expected_domains": [
+            "eco-friendlycleaningserviceindowntownarea.com",
+            "eco-friendlyin.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service specializing in ethical sourcing",
+        "expected_domains": [
+            "eco-friendlycleaningservicespecializinginethicalsourcing.com",
+            "eco-friendlyspecializing.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service with a focus on community engagement",
+        "expected_domains": [
+            "eco-friendlycleaningservicewithafocusoncommunityengagement.com",
+            "eco-friendlywith.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service offering personalized customer service",
+        "expected_domains": [
+            "eco-friendlycleaningserviceofferingpersonalizedcustomerservice.com",
+            "eco-friendlyoffering.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service using blockchain technology",
+        "expected_domains": [
+            "eco-friendlycleaningserviceusingblockchaintechnology.com",
+            "eco-friendlyusing.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service for small businesses",
+        "expected_domains": [
+            "eco-friendlycleaningserviceforsmallbusinesses.com",
+            "eco-friendlyfor.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service with a unique artistic flair",
+        "expected_domains": [
+            "eco-friendlycleaningservicewithauniqueartisticflair.com",
+            "eco-friendlywith.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service providing educational workshops",
+        "expected_domains": [
+            "eco-friendlycleaningserviceprovidingeducationalworkshops.com",
+            "eco-friendlyproviding.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service known for its innovative approach",
+        "expected_domains": [
+            "eco-friendlycleaningserviceknownforitsinnovativeapproach.com",
+            "eco-friendlyknown.net"
+        ]
+    },
+    {
+        "business_description": "eco-friendly cleaning service serving gourmet pastries",
+        "expected_domains": [
+            "eco-friendlycleaningserviceservinggourmetpastries.com",
+            "eco-friendlyserving.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade in downtown area",
+        "expected_domains": [
+            "virtualrealitygamingarcadeindowntownarea.com",
+            "virtualin.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade specializing in ethical sourcing",
+        "expected_domains": [
+            "virtualrealitygamingarcadespecializinginethicalsourcing.com",
+            "virtualspecializing.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade with a focus on community engagement",
+        "expected_domains": [
+            "virtualrealitygamingarcadewithafocusoncommunityengagement.com",
+            "virtualwith.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade offering personalized customer service",
+        "expected_domains": [
+            "virtualrealitygamingarcadeofferingpersonalizedcustomerservice.com",
+            "virtualoffering.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade using blockchain technology",
+        "expected_domains": [
+            "virtualrealitygamingarcadeusingblockchaintechnology.com",
+            "virtualusing.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade for small businesses",
+        "expected_domains": [
+            "virtualrealitygamingarcadeforsmallbusinesses.com",
+            "virtualfor.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade with a unique artistic flair",
+        "expected_domains": [
+            "virtualrealitygamingarcadewithauniqueartisticflair.com",
+            "virtualwith.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade providing educational workshops",
+        "expected_domains": [
+            "virtualrealitygamingarcadeprovidingeducationalworkshops.com",
+            "virtualproviding.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade known for its innovative approach",
+        "expected_domains": [
+            "virtualrealitygamingarcadeknownforitsinnovativeapproach.com",
+            "virtualknown.net"
+        ]
+    },
+    {
+        "business_description": "virtual reality gaming arcade serving gourmet pastries",
+        "expected_domains": [
+            "virtualrealitygamingarcadeservinggourmetpastries.com",
+            "virtualserving.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique in downtown area",
+        "expected_domains": [
+            "handmadejewelryboutiqueindowntownarea.com",
+            "handmadein.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique specializing in ethical sourcing",
+        "expected_domains": [
+            "handmadejewelryboutiquespecializinginethicalsourcing.com",
+            "handmadespecializing.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique with a focus on community engagement",
+        "expected_domains": [
+            "handmadejewelryboutiquewithafocusoncommunityengagement.com",
+            "handmadewith.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique offering personalized customer service",
+        "expected_domains": [
+            "handmadejewelryboutiqueofferingpersonalizedcustomerservice.com",
+            "handmadeoffering.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique using blockchain technology",
+        "expected_domains": [
+            "handmadejewelryboutiqueusingblockchaintechnology.com",
+            "handmadeusing.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique for small businesses",
+        "expected_domains": [
+            "handmadejewelryboutiqueforsmallbusinesses.com",
+            "handmadefor.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique with a unique artistic flair",
+        "expected_domains": [
+            "handmadejewelryboutiquewithauniqueartisticflair.com",
+            "handmadewith.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique providing educational workshops",
+        "expected_domains": [
+            "handmadejewelryboutiqueprovidingeducationalworkshops.com",
+            "handmadeproviding.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique known for its innovative approach",
+        "expected_domains": [
+            "handmadejewelryboutiqueknownforitsinnovativeapproach.com",
+            "handmadeknown.net"
+        ]
+    },
+    {
+        "business_description": "handmade jewelry boutique serving gourmet pastries",
+        "expected_domains": [
+            "handmadejewelryboutiqueservinggourmetpastries.com",
+            "handmadeserving.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm in downtown area",
+        "expected_domains": [
+            "datascienceconsultingfirmindowntownarea.com",
+            "datain.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm specializing in ethical sourcing",
+        "expected_domains": [
+            "datascienceconsultingfirmspecializinginethicalsourcing.com",
+            "dataspecializing.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm with a focus on community engagement",
+        "expected_domains": [
+            "datascienceconsultingfirmwithafocusoncommunityengagement.com",
+            "datawith.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm offering personalized customer service",
+        "expected_domains": [
+            "datascienceconsultingfirmofferingpersonalizedcustomerservice.com",
+            "dataoffering.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm using blockchain technology",
+        "expected_domains": [
+            "datascienceconsultingfirmusingblockchaintechnology.com",
+            "datausing.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm for small businesses",
+        "expected_domains": [
+            "datascienceconsultingfirmforsmallbusinesses.com",
+            "datafor.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm with a unique artistic flair",
+        "expected_domains": [
+            "datascienceconsultingfirmwithauniqueartisticflair.com",
+            "datawith.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm providing educational workshops",
+        "expected_domains": [
+            "datascienceconsultingfirmprovidingeducationalworkshops.com",
+            "dataproviding.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm known for its innovative approach",
+        "expected_domains": [
+            "datascienceconsultingfirmknownforitsinnovativeapproach.com",
+            "dataknown.net"
+        ]
+    },
+    {
+        "business_description": "data science consulting firm serving gourmet pastries",
+        "expected_domains": [
+            "datascienceconsultingfirmservinggourmetpastries.com",
+            "dataserving.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery in downtown area",
+        "expected_domains": [
+            "craftbreweryindowntownarea.com",
+            "craftin.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery specializing in ethical sourcing",
+        "expected_domains": [
+            "craftbreweryspecializinginethicalsourcing.com",
+            "craftspecializing.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery with a focus on community engagement",
+        "expected_domains": [
+            "craftbrewerywithafocusoncommunityengagement.com",
+            "craftwith.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery offering personalized customer service",
+        "expected_domains": [
+            "craftbreweryofferingpersonalizedcustomerservice.com",
+            "craftoffering.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery using blockchain technology",
+        "expected_domains": [
+            "craftbreweryusingblockchaintechnology.com",
+            "craftusing.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery for small businesses",
+        "expected_domains": [
+            "craftbreweryforsmallbusinesses.com",
+            "craftfor.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery with a unique artistic flair",
+        "expected_domains": [
+            "craftbrewerywithauniqueartisticflair.com",
+            "craftwith.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery providing educational workshops",
+        "expected_domains": [
+            "craftbreweryprovidingeducationalworkshops.com",
+            "craftproviding.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery known for its innovative approach",
+        "expected_domains": [
+            "craftbreweryknownforitsinnovativeapproach.com",
+            "craftknown.net"
+        ]
+    },
+    {
+        "business_description": "craft brewery serving gourmet pastries",
+        "expected_domains": [
+            "craftbreweryservinggourmetpastries.com",
+            "craftserving.net"
+        ]
+    }
+]
